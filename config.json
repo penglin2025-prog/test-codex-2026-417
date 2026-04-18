@@ -1,0 +1,32 @@
+{
+  "paths": {
+    "logs_dir": "logs"
+  },
+  "spot": {
+    "min_quote_volume": 8000000,
+    "liquidity_high": 250000000,
+    "liquidity_mid": 80000000,
+    "momentum_low": 2,
+    "momentum_high": 9,
+    "momentum_extreme": 15,
+    "near_breakout_pct": -0.3,
+    "rsi_low": 45,
+    "rsi_high": 68,
+    "rsi_overheat": 75,
+    "target_proximity_ratio": 0.98,
+    "thresholds": {
+      "strong_buy": 85,
+      "buy": 70,
+      "watch": 55
+    },
+    "pattern": {
+      "w_bottom_gap_limit": 0.08,
+      "breakout_close_pct": 0.005,
+      "breakout_prev_tolerance": 0.01,
+      "volume_confirm_multiplier": 1.2,
+      "hs_shoulder_diff_limit": 0.09,
+      "triangle_progress_min": 0.45,
+      "triangle_progress_max": 1.3
+    }
+  }
+}
